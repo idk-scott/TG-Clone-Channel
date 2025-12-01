@@ -1,0 +1,6 @@
+pyrogram>=2.0.106
+tgcrypto>=1.2.5
+streamlit>=1.28.0
+streamlit-autorefresh>=1.0.1
+nest_asyncio>=1.6.0
+

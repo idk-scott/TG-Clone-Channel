@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Telegram session
+*.session
+*.session-journal
+
+# Temp files
+.auth_*.json
+.copy_*.json
+.copy_logs.txt
+.credentials.json
+
+# Database
+*.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
